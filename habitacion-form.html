@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nueva habitación · Fundaula Hotel Galáctico</title>
+    <link rel="icon" type="image/svg+xml" href="img/cassette.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Rubik:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="css/habitacion-form.css">
+</head>
+<body>
+<div class="app">
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="cassette">
+                <p class="cassette-label">Fundaula</p>
+                <div class="cassette-window">
+                    <span class="reel"></span>
+                    <span class="reel"></span>
+                </div>
+            </div>
+            <p class="brand-tagline">Hotel galáctico · Vol. 1</p>
+        </div>
+        <nav class="menu">
+            <p class="menu-title">Cara A</p>
+            <a href="menu.html"><span class="track">01</span>Inicio</a>
+            <a href="habitaciones.html" aria-current="page"><span class="track">02</span>Habitaciones</a>
+            <a href="huespedes.html"><span class="track">03</span>Huéspedes</a>
+            <a href="incidencias.html"><span class="track">04</span>Incidencias</a>
+            <a href="reservas.html"><span class="track">05</span>Reservas</a>
+        </nav>
+        <div class="user">
+            <p><strong>daniH</strong><br><small>Recepcionista</small></p>
+            <a class="btn btn-secondary" href="index.html">Salir</a>
+        </div>
+        <p class="credit">Imagen de fondo: NASA, ESA, E. Jullo, P. Natarajan y J-P. Kneib</p>
+    </aside>
+
+    <main class="content">
+        <section class="form-layout">
+            <section class="brief">
+                <hgroup>
+                    <p class="subtitle">Track 02 · Formulario</p>
+                    <h1>Nueva habitación</h1>
+                </hgroup>
+                <p class="brief-text">Da de alta una habitación indicando número, tipo, precio por noche, estado y orientación.</p>
+                <p class="brief-note">Los campos marcados como <b>opcional</b> se pueden dejar vacíos.</p>
+            </section>
+
+            <article class="label-card form-card">
+                <h2>Datos de la habitación</h2>
+                <form action="habitaciones.html" method="get">
+                    <div class="fields">
+                        <div class="field">
+                            <label for="number">Número</label>
+                            <input type="number" id="number" name="number" placeholder="Ej. 302" min="1">
+                        </div>
+                        <div class="field">
+                            <label for="type">Tipo</label>
+                            <select id="type" name="type"><option>Individual</option><option>Doble</option><option>Suite</option></select>
+                        </div>
+                        <div class="field">
+                            <label for="price">Precio por noche</label>
+                            <input type="number" id="price" name="price" placeholder="0,00 €" min="0" step="0.01">
+                        </div>
+                        <div class="field">
+                            <label for="availability">Disponibilidad</label>
+                            <select id="availability" name="availability"><option>Disponible</option><option>Ocupada</option><option>Limpieza</option><option>Mantenimiento</option></select>
+                        </div>
+                        <div class="field field-wide">
+                            <label for="orientation">Orientación</label>
+                            <select id="orientation" name="orientation"><option>Interior</option><option>Exterior</option></select>
+                        </div>
+                    </div>
+                    <div class="form-buttons">
+                        <button class="btn btn-primary" type="submit">Guardar</button>
+                        <a class="btn btn-secondary" href="habitaciones.html">Volver</a>
+                    </div>
+                </form>
+            </article>
+        </section>
+    </main>
+</div>
+</body>
+</html>

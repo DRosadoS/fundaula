@@ -1,0 +1,415 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* incidencia-form.html · Nueva incidencia */
+
+/* ---------- Palette (img/paletacolores.png) ---------- */
+:root {
+    --purple: #A200FF;
+    --blue: #0E6BA8;
+    --cream: #FFEEC7;
+    --white: #F9F9F9;
+    --black: #000000;
+}
+
+/* ---------- Base: galaxy background ---------- */
+body {
+    min-width: 1280px;
+    min-height: 100vh;
+    font-family: 'Rubik', sans-serif;
+    font-size: 17px;
+    color: var(--white);
+    background: var(--black) url("../img/galaxy.jpg") center / cover fixed;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+/* ---------- Cassette (rectangle + window + two reels) ---------- */
+.cassette {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: var(--black);
+    background: var(--cream);
+    border: 3px solid var(--black);
+    border-radius: 12px;
+}
+
+.cassette-label {
+    font-family: 'Bungee', sans-serif;
+    text-align: center;
+    color: var(--white);
+    background: var(--purple);
+    border-radius: 6px;
+}
+
+.cassette-window {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background: var(--black);
+    border-radius: 999px;
+}
+
+.cassette-window .reel {
+    border-radius: 50%;
+    background: var(--black);
+    border: 6px solid var(--white);
+}
+
+/* ---------- Layout: sidebar on the left + content ---------- */
+.app {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 260px 1fr;
+}
+
+.sidebar {
+    padding: 28px 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+    background: rgba(0, 0, 0, .85);
+    border-right: 4px solid var(--purple);
+}
+
+.brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+}
+
+.brand .cassette {
+    width: 170px;
+    padding: 10px;
+    box-shadow: 5px 5px 0 var(--purple);
+}
+
+.brand .cassette-label {
+    padding: 3px;
+    font-size: 15px;
+}
+
+.brand .cassette-window {
+    height: 40px;
+}
+
+.brand .reel {
+    width: 28px;
+    height: 28px;
+    border-width: 5px;
+}
+
+.brand-tagline {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--cream);
+}
+
+.menu {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.menu-title {
+    font-family: 'Bungee', sans-serif;
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: var(--cream);
+}
+
+.menu a {
+    padding: 10px 14px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 700;
+    border: 2px solid transparent;
+    border-radius: 10px;
+}
+
+.menu a:hover {
+    border-color: var(--cream);
+}
+
+.track {
+    min-width: 34px;
+    padding: 2px 6px;
+    font-family: 'Bungee', sans-serif;
+    font-size: 13px;
+    text-align: center;
+    color: var(--white);
+    background: var(--purple);
+    border-radius: 6px;
+}
+
+.menu a[aria-current="page"] {
+    color: var(--black);
+    background: var(--cream);
+    border-color: var(--black);
+    box-shadow: 4px 4px 0 var(--purple);
+}
+
+.user {
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: var(--black);
+    background: var(--cream);
+    border: 3px solid var(--black);
+    border-radius: 12px;
+}
+
+.user small {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--purple);
+}
+
+.credit {
+    font-size: 11px;
+    color: var(--cream);
+    opacity: .7;
+}
+
+/* ---------- Content ---------- */
+.content {
+    padding: 36px 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+}
+
+.subtitle {
+    display: inline-block;
+    margin-bottom: 8px;
+    padding: 3px 10px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--black);
+    background: var(--cream);
+    border-radius: 6px;
+}
+
+h1 {
+    font-family: 'Bungee', sans-serif;
+    font-weight: 400;
+    font-size: 52px;
+    line-height: 1;
+    color: var(--cream);
+    white-space: nowrap;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+    display: inline-block;
+    padding: 11px 22px;
+    font-weight: 700;
+    font-size: 16px;
+    text-align: center;
+    white-space: nowrap;
+    border: 3px solid var(--black);
+    border-radius: 10px;
+    box-shadow: 4px 4px 0 var(--black);
+    cursor: pointer;
+}
+
+.btn:hover {
+    box-shadow: 2px 2px 0 var(--black);
+}
+
+.btn-primary {
+    color: var(--white);
+    background: var(--purple);
+}
+
+.btn-secondary {
+    color: var(--black);
+    background: var(--white);
+}
+
+/* ---------- Form fields ---------- */
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.field label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.field label em {
+    font-style: normal;
+    font-weight: 500;
+    opacity: .6;
+}
+
+.field input,
+.field select,
+.field textarea {
+    height: 46px;
+    padding: 0 14px;
+    font-size: 16px;
+    color: var(--black);
+    background: var(--white);
+    border: 2px solid var(--black);
+    border-radius: 8px;
+}
+
+.field textarea {
+    height: 84px;
+    padding-top: 12px;
+    resize: vertical;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+    outline: 3px solid var(--purple);
+}
+
+/* ---------- Cassette-label card ---------- */
+.label-card {
+    color: var(--black);
+    background: var(--cream);
+    border: 3px solid var(--black);
+    border-radius: 12px;
+    box-shadow: 8px 8px 0 var(--purple);
+}
+
+/* ---------- Form page ---------- */
+.form-layout {
+    display: grid;
+    grid-template-columns: 370px 1fr;
+    gap: 44px;
+    align-items: start;
+}
+
+.brief {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.brief h1 {
+    font-size: 44px;
+    white-space: normal;
+}
+
+.brief-text {
+    padding: 14px 16px;
+    font-size: 17px;
+    line-height: 1.45;
+    background: rgba(0, 0, 0, .75);
+    border-radius: 10px;
+}
+
+.brief-note {
+    padding: 14px 16px;
+    font-size: 15px;
+    color: var(--black);
+    background: var(--cream);
+    border: 3px dashed var(--black);
+    border-radius: 10px;
+}
+
+.form-card {
+    padding: 26px 30px 30px;
+}
+
+.form-card h2 {
+    margin-bottom: 20px;
+    font-family: 'Bungee', sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    color: var(--purple);
+}
+
+.fields {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px 22px;
+}
+
+.field-wide {
+    grid-column: 1 / -1;
+}
+
+.form-buttons {
+    margin-top: 24px;
+    display: flex;
+    gap: 14px;
+}
+
+/* ---------- Priority picker (radio buttons) ---------- */
+.segmented {
+    border: none;
+}
+
+.segmented legend {
+    margin-bottom: 6px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.segmented-options {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.segmented input {
+    position: absolute;
+    opacity: 0;
+}
+
+.segmented label {
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: 700;
+    background: var(--white);
+    border: 2px solid var(--black);
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.segmented input:checked + label {
+    color: var(--white);
+    background: var(--purple);
+    box-shadow: 3px 3px 0 var(--black);
+}

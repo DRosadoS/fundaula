@@ -1,0 +1,427 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* incidencias.html · Incidencias */
+
+/* ---------- Palette (img/paletacolores.png) ---------- */
+:root {
+    --purple: #A200FF;
+    --blue: #0E6BA8;
+    --cream: #FFEEC7;
+    --white: #F9F9F9;
+    --black: #000000;
+}
+
+/* ---------- Base: galaxy background ---------- */
+body {
+    min-width: 1280px;
+    min-height: 100vh;
+    font-family: 'Rubik', sans-serif;
+    font-size: 17px;
+    color: var(--white);
+    background: var(--black) url("../img/galaxy.jpg") center / cover fixed;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+/* ---------- Cassette (rectangle + window + two reels) ---------- */
+.cassette {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: var(--black);
+    background: var(--cream);
+    border: 3px solid var(--black);
+    border-radius: 12px;
+}
+
+.cassette-label {
+    font-family: 'Bungee', sans-serif;
+    text-align: center;
+    color: var(--white);
+    background: var(--purple);
+    border-radius: 6px;
+}
+
+.cassette-window {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background: var(--black);
+    border-radius: 999px;
+}
+
+.cassette-window .reel {
+    border-radius: 50%;
+    background: var(--black);
+    border: 6px solid var(--white);
+}
+
+/* ---------- Layout: sidebar on the left + content ---------- */
+.app {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 260px 1fr;
+}
+
+.sidebar {
+    padding: 28px 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+    background: rgba(0, 0, 0, .85);
+    border-right: 4px solid var(--purple);
+}
+
+.brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+}
+
+.brand .cassette {
+    width: 170px;
+    padding: 10px;
+    box-shadow: 5px 5px 0 var(--purple);
+}
+
+.brand .cassette-label {
+    padding: 3px;
+    font-size: 15px;
+}
+
+.brand .cassette-window {
+    height: 40px;
+}
+
+.brand .reel {
+    width: 28px;
+    height: 28px;
+    border-width: 5px;
+}
+
+.brand-tagline {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--cream);
+}
+
+.menu {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.menu-title {
+    font-family: 'Bungee', sans-serif;
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: var(--cream);
+}
+
+.menu a {
+    padding: 10px 14px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 700;
+    border: 2px solid transparent;
+    border-radius: 10px;
+}
+
+.menu a:hover {
+    border-color: var(--cream);
+}
+
+.track {
+    min-width: 34px;
+    padding: 2px 6px;
+    font-family: 'Bungee', sans-serif;
+    font-size: 13px;
+    text-align: center;
+    color: var(--white);
+    background: var(--purple);
+    border-radius: 6px;
+}
+
+.menu a[aria-current="page"] {
+    color: var(--black);
+    background: var(--cream);
+    border-color: var(--black);
+    box-shadow: 4px 4px 0 var(--purple);
+}
+
+.user {
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: var(--black);
+    background: var(--cream);
+    border: 3px solid var(--black);
+    border-radius: 12px;
+}
+
+.user small {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--purple);
+}
+
+.credit {
+    font-size: 11px;
+    color: var(--cream);
+    opacity: .7;
+}
+
+/* ---------- Content ---------- */
+.content {
+    padding: 36px 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+}
+
+.page-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 28px;
+}
+
+.subtitle {
+    display: inline-block;
+    margin-bottom: 8px;
+    padding: 3px 10px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--black);
+    background: var(--cream);
+    border-radius: 6px;
+}
+
+h1 {
+    font-family: 'Bungee', sans-serif;
+    font-weight: 400;
+    font-size: 52px;
+    line-height: 1;
+    color: var(--cream);
+    white-space: nowrap;
+}
+
+.header-right {
+    display: flex;
+    align-items: flex-end;
+    gap: 16px;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+    display: inline-block;
+    padding: 11px 22px;
+    font-weight: 700;
+    font-size: 16px;
+    text-align: center;
+    white-space: nowrap;
+    border: 3px solid var(--black);
+    border-radius: 10px;
+    box-shadow: 4px 4px 0 var(--black);
+    cursor: pointer;
+}
+
+.btn:hover {
+    box-shadow: 2px 2px 0 var(--black);
+}
+
+.btn-primary {
+    color: var(--white);
+    background: var(--purple);
+}
+
+.btn-secondary {
+    color: var(--black);
+    background: var(--white);
+}
+
+/* ---------- Counters (like a tape counter) ---------- */
+.stats {
+    display: flex;
+    gap: 10px;
+}
+
+.stat {
+    min-width: 110px;
+    padding: 8px 14px;
+    display: flex;
+    flex-direction: column;
+    background: var(--black);
+    border: 3px solid var(--cream);
+    border-radius: 10px;
+}
+
+.stat b {
+    font-family: 'Bungee', sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 1.2;
+    color: var(--cream);
+}
+
+.stat span {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.stat-purple {
+    border-color: var(--purple);
+}
+
+.stat-blue {
+    border-color: var(--blue);
+}
+
+/* ---------- Status labels ---------- */
+.pill {
+    display: inline-block;
+    padding: 3px 10px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--black);
+    border: 2px solid var(--black);
+    border-radius: 6px;
+}
+
+.pill-blue {
+    color: var(--white);
+    background: var(--blue);
+}
+
+.pill-purple {
+    color: var(--white);
+    background: var(--purple);
+}
+
+.pill-outline {
+    background: var(--white);
+    border-style: dashed;
+}
+
+/* ---------- Row actions ---------- */
+.actions {
+    display: flex;
+    gap: 6px;
+}
+
+.action {
+    padding: 4px 10px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--black);
+    background: var(--white);
+    border: 2px solid var(--black);
+    border-radius: 6px;
+}
+
+.action:hover {
+    background: var(--cream);
+}
+
+.action-view {
+    color: var(--white);
+    background: var(--blue);
+}
+
+.action-delete {
+    color: var(--white);
+    background: var(--purple);
+}
+
+/* ---------- Cassette-label card ---------- */
+.label-card {
+    color: var(--black);
+    background: var(--cream);
+    border: 3px solid var(--black);
+    border-radius: 12px;
+    box-shadow: 8px 8px 0 var(--purple);
+}
+
+/* ---------- Table ---------- */
+.panel {
+    overflow: hidden;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+
+.data-table th {
+    padding: 13px 14px;
+    text-align: left;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--cream);
+    background: var(--black);
+}
+
+.data-table td {
+    padding: 12px 14px;
+    border-bottom: 2px solid var(--black);
+}
+
+.data-table tr:last-child td {
+    border-bottom: none;
+}
+
+.cell-id {
+    opacity: .55;
+}
+
+.cell-room {
+    font-family: 'Bungee', sans-serif;
+    font-size: 18px;
+}
+
+.stars {
+    font-size: 18px;
+    letter-spacing: 2px;
+    color: var(--purple);
+}
+
+.stars span {
+    color: var(--black);
+    opacity: .2;
+}

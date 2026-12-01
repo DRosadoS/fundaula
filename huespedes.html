@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huéspedes · Fundaula Hotel Galáctico</title>
+    <link rel="icon" type="image/svg+xml" href="img/cassette.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Rubik:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="css/huespedes.css">
+</head>
+<body>
+<div class="app">
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="cassette">
+                <p class="cassette-label">Fundaula</p>
+                <div class="cassette-window">
+                    <span class="reel"></span>
+                    <span class="reel"></span>
+                </div>
+            </div>
+            <p class="brand-tagline">Hotel galáctico · Vol. 1</p>
+        </div>
+        <nav class="menu">
+            <p class="menu-title">Cara A</p>
+            <a href="menu.html"><span class="track">01</span>Inicio</a>
+            <a href="habitaciones.html"><span class="track">02</span>Habitaciones</a>
+            <a href="huespedes.html" aria-current="page"><span class="track">03</span>Huéspedes</a>
+            <a href="incidencias.html"><span class="track">04</span>Incidencias</a>
+            <a href="reservas.html"><span class="track">05</span>Reservas</a>
+        </nav>
+        <div class="user">
+            <p><strong>daniH</strong><br><small>Recepcionista</small></p>
+            <a class="btn btn-secondary" href="index.html">Salir</a>
+        </div>
+        <p class="credit">Imagen de fondo: NASA, ESA, E. Jullo, P. Natarajan y J-P. Kneib</p>
+    </aside>
+
+    <main class="content">
+        <section class="page-header">
+            <hgroup>
+                <p class="subtitle">Track 03 · Gestión de</p>
+                <h1>Huéspedes</h1>
+            </hgroup>
+            <div class="header-right">
+                <ul class="stats">
+                    <li class="stat stat-blue"><b>3</b><span>Registrados</span></li>
+                </ul>
+                <a class="btn btn-primary" href="huesped-form.html">+ Nuevo huésped</a>
+            </div>
+        </section>
+
+        <section class="cards">
+            <article class="label-card card">
+                <span class="pill pill-outline">Huésped 1</span>
+                <div class="reel reel-purple">FP</div>
+                <div>
+                    <h2>Fulanito</h2>
+                    <p>Perez Martin</p>
+                </div>
+                <div class="actions"><a class="action action-view" href="#">Ver</a> <a class="action" href="huesped-form.html">Editar</a> <a class="action action-delete" href="huespedes-error.html">Eliminar</a></div>
+            </article>
+            <article class="label-card card">
+                <span class="pill pill-outline">Huésped 3</span>
+                <div class="reel reel-blue">SL</div>
+                <div>
+                    <h2>Sotanito</h2>
+                    <p>Lopez Hernandez</p>
+                </div>
+                <div class="actions"><a class="action action-view" href="#">Ver</a> <a class="action" href="huesped-form.html">Editar</a> <a class="action action-delete" href="#">Eliminar</a></div>
+            </article>
+            <article class="label-card card">
+                <span class="pill pill-outline">Huésped 4</span>
+                <div class="reel">MS</div>
+                <div>
+                    <h2>Menganita</h2>
+                    <p>Smith Reverte</p>
+                </div>
+                <div class="actions"><a class="action action-view" href="#">Ver</a> <a class="action" href="huesped-form.html">Editar</a> <a class="action action-delete" href="#">Eliminar</a></div>
+            </article>
+            <article class="card card-new">
+                <a href="huesped-form.html"><b>+</b><span>Nuevo huésped</span></a>
+            </article>
+        </section>
+    </main>
+</div>
+</body>
+</html>

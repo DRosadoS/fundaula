@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuevo vuelo · Fundaula Orbital</title>
+    <link rel="icon" type="image/svg+xml" href="img/logo/logo-icon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Exo+2:wght@400;600;800&display=swap">
+    <link rel="stylesheet" href="css/reserva-form.css">
+</head>
+<body>
+<div class="app">
+    <aside class="sidebar">
+        <div class="brand">
+            <img class="brand-logo" src="img/logo/logo-icon.svg" alt="">
+            <p class="brand-name">Fundaula<span>ORBITAL</span></p>
+        </div>
+        <nav class="menu">
+            <a href="menu.html">Puente de mando<small>Inicio</small></a>
+            <a href="habitaciones.html">Cabinas<small>Habitaciones</small></a>
+            <a href="huespedes.html">Pasajeros<small>Huéspedes</small></a>
+            <a href="incidencias.html">Averías a bordo<small>Incidencias</small></a>
+            <a href="reservas.html" aria-current="page">Reservas de vuelo<small>Reservas</small></a>
+        </nav>
+        <div class="user">
+            <p><strong>daniH</strong><br><small>Recepcionista</small></p>
+            <a class="btn btn-secondary" href="index.html">Salir</a>
+        </div>
+        <p class="credit">Imagen de fondo: NASA, ESA, E. Jullo, P. Natarajan y J-P. Kneib</p>
+    </aside>
+
+    <main class="content">
+        <section class="form-layout">
+            <section class="brief">
+                <hgroup>
+                    <p class="subtitle">Nueva reserva</p>
+                    <h1>Nuevo vuelo</h1>
+                </hgroup>
+                <p class="brief-text">Asigna cabina y pasajero, fija las fechas de la estancia y el tipo de pensión.</p>
+                <p class="brief-note">Los campos marcados como <b>opcional</b> se pueden dejar vacíos.</p>
+            </section>
+
+            <article class="form-card">
+                <h2>Datos de la reserva</h2>
+                <form action="reservas.html" method="get">
+                    <div class="fields">
+                        <div class="field">
+                            <label for="room">Cabina</label>
+                            <select id="room" name="room"><option>101 · Individual</option><option>102 · Doble</option><option>103 · Doble</option><option>201 · Suite</option><option>202 · Individual</option><option>203 · Doble</option><option>301 · Suite</option></select>
+                        </div>
+                        <div class="field">
+                            <label for="guest">Pasajero</label>
+                            <select id="guest" name="guest"><option>Fulanito Perez Martin</option><option>Sotanito Lopez Hernandez</option><option>Menganita Smith Reverte</option></select>
+                        </div>
+                        <div class="field">
+                            <label for="check-in">Fecha de entrada</label>
+                            <input type="date" id="check-in" name="check-in">
+                        </div>
+                        <div class="field">
+                            <label for="check-out">Fecha de salida</label>
+                            <input type="date" id="check-out" name="check-out">
+                        </div>
+                        <div class="field">
+                            <label for="board">Tipo de pensión</label>
+                            <select id="board" name="board"><option>Alojamiento</option><option>Media</option><option>Completa</option></select>
+                        </div>
+                        <div class="field">
+                            <label for="status">Estado</label>
+                            <select id="status" name="status"><option>Pendiente</option><option>Confirmada</option><option>Cancelada</option></select>
+                        </div>
+                        <div class="field">
+                            <label for="guests">Nº de pasajeros</label>
+                            <input type="number" id="guests" name="guests" value="1" min="1">
+                        </div>
+                        <div class="field">
+                            <label for="notes">Observaciones <em>opcional</em></label>
+                            <input type="text" id="notes" name="notes" placeholder="Escribe una nota…">
+                        </div>
+                    </div>
+                    <div class="form-buttons">
+                        <button class="btn btn-primary" type="submit">Guardar</button>
+                        <a class="btn btn-secondary" href="reservas.html">Volver</a>
+                    </div>
+                </form>
+            </article>
+        </section>
+    </main>
+</div>
+</body>
+</html>

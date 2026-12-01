@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Incidencias · Fundaula Hotel Galáctico</title>
+    <link rel="icon" type="image/svg+xml" href="img/cassette.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Rubik:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="css/incidencias.css">
+</head>
+<body>
+<div class="app">
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="cassette">
+                <p class="cassette-label">Fundaula</p>
+                <div class="cassette-window">
+                    <span class="reel"></span>
+                    <span class="reel"></span>
+                </div>
+            </div>
+            <p class="brand-tagline">Hotel galáctico · Vol. 1</p>
+        </div>
+        <nav class="menu">
+            <p class="menu-title">Cara A</p>
+            <a href="menu.html"><span class="track">01</span>Inicio</a>
+            <a href="habitaciones.html"><span class="track">02</span>Habitaciones</a>
+            <a href="huespedes.html"><span class="track">03</span>Huéspedes</a>
+            <a href="incidencias.html" aria-current="page"><span class="track">04</span>Incidencias</a>
+            <a href="reservas.html"><span class="track">05</span>Reservas</a>
+        </nav>
+        <div class="user">
+            <p><strong>daniH</strong><br><small>Recepcionista</small></p>
+            <a class="btn btn-secondary" href="index.html">Salir</a>
+        </div>
+        <p class="credit">Imagen de fondo: NASA, ESA, E. Jullo, P. Natarajan y J-P. Kneib</p>
+    </aside>
+
+    <main class="content">
+        <section class="page-header">
+            <hgroup>
+                <p class="subtitle">Track 04 · Gestión de</p>
+                <h1>Incidencias</h1>
+            </hgroup>
+            <div class="header-right">
+                <ul class="stats">
+                    <li class="stat stat-purple"><b>2</b><span>Abiertas</span></li>
+                    <li class="stat stat-blue"><b>1</b><span>En curso</span></li>
+                    <li class="stat"><b>2</b><span>Cerradas</span></li>
+                </ul>
+                <a class="btn btn-primary" href="incidencia-form.html">+ Nueva incidencia</a>
+            </div>
+        </section>
+
+        <section class="label-card panel">
+            <table class="data-table">
+                <thead>
+                    <tr><th>ID</th><th>Hab.</th><th>Estado</th><th>Prioridad</th><th>Descripción</th><th>Apertura</th><th>Cierre</th><th>Acciones</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="cell-id">1</td>
+                        <td class="cell-room">101</td>
+                        <td><span class="pill pill-purple">Abierta</span></td>
+                        <td><span class="stars" title="Prioridad Alta">★★★</span></td>
+                        <td>Fuga de agua grave en el baño</td>
+                        <td>19/05/26</td>
+                        <td>20/05/26</td>
+                        <td><div class="actions"><a class="action action-view" href="#">Ver</a> <a class="action" href="incidencia-form.html">Editar</a> <a class="action action-delete" href="#">Eliminar</a></div></td>
+                    </tr>
+                    <tr>
+                        <td class="cell-id">2</td>
+                        <td class="cell-room">102</td>
+                        <td><span class="pill pill-blue">En curso</span></td>
+                        <td><span class="stars" title="Prioridad Media">★★<span>★</span></span></td>
+                        <td>El aire acondicionado no enfría lo suficiente</td>
+                        <td>19/05/26</td>
+                        <td>20/05/26</td>
+                        <td><div class="actions"><a class="action action-view" href="#">Ver</a> <a class="action" href="incidencia-form.html">Editar</a> <a class="action action-delete" href="#">Eliminar</a></div></td>
+                    </tr>
+                    <tr>
+                        <td class="cell-id">3</td>
+                        <td class="cell-room">103</td>
+                        <td><span class="pill pill-outline">Cerrada</span></td>
+                        <td><span class="stars" title="Prioridad Baja">★<span>★★</span></span></td>
+                        <td>Bombilla de la mesita fundida y cambiada</td>
+                        <td>18/05/26</td>
+                        <td>22/05/26</td>
+                        <td><div class="actions"><a class="action action-view" href="#">Ver</a> <a class="action" href="incidencia-form.html">Editar</a> <a class="action action-delete" href="#">Eliminar</a></div></td>
+                    </tr>
+                    <tr>
+                        <td class="cell-id">4</td>
+                        <td class="cell-room">201</td>
+                        <td><span class="pill pill-purple">Abierta</span></td>
+                        <td><span class="stars" title="Prioridad Baja">★<span>★★</span></span></td>
+                        <td>Clavo suelto en cuadro de la habitación</td>
+                        <td>18/05/26</td>
+                        <td>22/05/26</td>
+                        <td><div class="actions"><a class="action action-view" href="#">Ver</a> <a class="action" href="incidencia-form.html">Editar</a> <a class="action action-delete" href="#">Eliminar</a></div></td>
+                    </tr>
+                    <tr>
+                        <td class="cell-id">6</td>
+                        <td class="cell-room">201</td>
+                        <td><span class="pill pill-outline">Cerrada</span></td>
+                        <td><span class="stars" title="Prioridad Media">★★<span>★</span></span></td>
+                        <td>Mando de la TV sin pilas</td>
+                        <td>30/12/20</td>
+                        <td>—</td>
+                        <td><div class="actions"><a class="action action-view" href="#">Ver</a> <a class="action" href="incidencia-form.html">Editar</a> <a class="action action-delete" href="#">Eliminar</a></div></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+</div>
+</body>
+</html>
