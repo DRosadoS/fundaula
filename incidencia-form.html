@@ -3,33 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nueva incidencia · Fundaula Hotel Galáctico</title>
-    <link rel="icon" type="image/svg+xml" href="img/cassette.svg">
+    <title>Nueva avería · Fundaula Orbital</title>
+    <link rel="icon" type="image/svg+xml" href="img/logo/logo-icon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Rubik:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Exo+2:wght@400;600;800&display=swap">
     <link rel="stylesheet" href="css/incidencia-form.css">
 </head>
 <body>
 <div class="app">
     <aside class="sidebar">
         <div class="brand">
-            <div class="cassette">
-                <p class="cassette-label">Fundaula</p>
-                <div class="cassette-window">
-                    <span class="reel"></span>
-                    <span class="reel"></span>
-                </div>
-            </div>
-            <p class="brand-tagline">Hotel galáctico · Vol. 1</p>
+            <img class="brand-logo" src="img/logo/logo-icon.svg" alt="">
+            <p class="brand-name">Fundaula<span>ORBITAL</span></p>
         </div>
         <nav class="menu">
-            <p class="menu-title">Cara A</p>
-            <a href="menu.html"><span class="track">01</span>Inicio</a>
-            <a href="habitaciones.html"><span class="track">02</span>Habitaciones</a>
-            <a href="huespedes.html"><span class="track">03</span>Huéspedes</a>
-            <a href="incidencias.html" aria-current="page"><span class="track">04</span>Incidencias</a>
-            <a href="reservas.html"><span class="track">05</span>Reservas</a>
+            <a href="menu.html">Puente de mando<small>Inicio</small></a>
+            <a href="habitaciones.html">Cabinas<small>Habitaciones</small></a>
+            <a href="huespedes.html">Pasajeros<small>Huéspedes</small></a>
+            <a href="incidencias.html" aria-current="page">Averías a bordo<small>Incidencias</small></a>
+            <a href="reservas.html">Reservas de vuelo<small>Reservas</small></a>
         </nav>
         <div class="user">
             <p><strong>daniH</strong><br><small>Recepcionista</small></p>
@@ -42,19 +35,19 @@
         <section class="form-layout">
             <section class="brief">
                 <hgroup>
-                    <p class="subtitle">Track 04 · Formulario</p>
-                    <h1>Nueva incidencia</h1>
+                    <p class="subtitle">Nueva incidencia</p>
+                    <h1>Nueva avería</h1>
                 </hgroup>
-                <p class="brief-text">Reporta un problema en una habitación e indica su prioridad para el equipo de mantenimiento.</p>
+                <p class="brief-text">Reporta una avería en una cabina e indica su prioridad para el equipo de mantenimiento.</p>
                 <p class="brief-note">Los campos marcados como <b>opcional</b> se pueden dejar vacíos.</p>
             </section>
 
-            <article class="label-card form-card">
-                <h2>Datos de la incidencia</h2>
+            <article class="form-card">
+                <h2>Datos de la avería</h2>
                 <form action="incidencias.html" method="get">
                     <div class="fields">
                         <div class="field">
-                            <label for="room">Habitación</label>
+                            <label for="room">Cabina</label>
                             <select id="room" name="room"><option>101</option><option>102</option><option>103</option><option>201</option><option>202</option><option>203</option><option>301</option></select>
                         </div>
                         <div class="field">
@@ -74,7 +67,7 @@
                         </fieldset>
                         <div class="field field-wide">
                             <label for="description">Descripción</label>
-                            <textarea id="description" name="description" placeholder="Describe la incidencia…"></textarea>
+                            <textarea id="description" name="description" placeholder="Describe la avería…"></textarea>
                         </div>
                         <div class="field">
                             <label for="opened-at">Fecha de apertura</label>

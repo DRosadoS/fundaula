@@ -3,33 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Menú principal · Fundaula Hotel Galáctico</title>
-    <link rel="icon" type="image/svg+xml" href="img/cassette.svg">
+    <title>Puente de mando · Fundaula Orbital</title>
+    <link rel="icon" type="image/svg+xml" href="img/logo/logo-icon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Rubik:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Exo+2:wght@400;600;800&display=swap">
     <link rel="stylesheet" href="css/menu.css">
 </head>
 <body>
 <div class="app">
     <aside class="sidebar">
         <div class="brand">
-            <div class="cassette">
-                <p class="cassette-label">Fundaula</p>
-                <div class="cassette-window">
-                    <span class="reel"></span>
-                    <span class="reel"></span>
-                </div>
-            </div>
-            <p class="brand-tagline">Hotel galáctico · Vol. 1</p>
+            <img class="brand-logo" src="img/logo/logo-icon.svg" alt="">
+            <p class="brand-name">Fundaula<span>ORBITAL</span></p>
         </div>
         <nav class="menu">
-            <p class="menu-title">Cara A</p>
-            <a href="menu.html" aria-current="page"><span class="track">01</span>Inicio</a>
-            <a href="habitaciones.html"><span class="track">02</span>Habitaciones</a>
-            <a href="huespedes.html"><span class="track">03</span>Huéspedes</a>
-            <a href="incidencias.html"><span class="track">04</span>Incidencias</a>
-            <a href="reservas.html"><span class="track">05</span>Reservas</a>
+            <a href="menu.html" aria-current="page">Puente de mando<small>Inicio</small></a>
+            <a href="habitaciones.html">Cabinas<small>Habitaciones</small></a>
+            <a href="huespedes.html">Pasajeros<small>Huéspedes</small></a>
+            <a href="incidencias.html">Averías a bordo<small>Incidencias</small></a>
+            <a href="reservas.html">Reservas de vuelo<small>Reservas</small></a>
         </nav>
         <div class="user">
             <p><strong>daniH</strong><br><small>Recepcionista</small></p>
@@ -41,66 +34,58 @@
     <main class="content">
         <section class="page-header">
             <hgroup>
-                <p class="subtitle">Track 01 · Menú principal</p>
-                <h1>Hola, daniH</h1>
+                <p class="subtitle">Menú principal</p>
+                <h1>Puente de mando</h1>
             </hgroup>
             <div class="header-right">
                 <ul class="stats">
                     <li class="stat stat-purple"><b>43%</b><span>Ocupación</span></li>
-                    <li class="stat stat-blue"><b>2</b><span>Llegadas hoy</span></li>
-                    <li class="stat"><b>1</b><span>Salidas hoy</span></li>
+                    <li class="stat"><b>2</b><span>Llegadas hoy</span></li>
+                    <li class="stat stat-cream"><b>1</b><span>Salidas hoy</span></li>
                 </ul>
             </div>
         </section>
 
-        <p class="greeting">Permisos: <span class="pill pill-purple">Recepcionista</span></p>
+        <p class="subtitle greeting">Hola, daniH · Permisos: <span class="pill pill-purple">Recepcionista</span></p>
 
         <section class="tiles">
             <article class="tile">
                 <a href="habitaciones.html">
-                    <div class="cassette">
-                        <p class="cassette-label">Habitaciones</p>
-                        <div class="cassette-window">
-                            <span class="reel"></span>
-                            <span class="reel"></span>
-                        </div>
-                        <div class="tile-info"><p>7 habitaciones · 3 libres</p><b>02</b></div>
+                    <div class="porthole ">01</div>
+                    <div>
+                        <small>Habitaciones</small>
+                        <h2>Cabinas</h2>
+                        <p>7 cabinas · 3 libres</p>
                     </div>
                 </a>
             </article>
             <article class="tile">
                 <a href="huespedes.html">
-                    <div class="cassette">
-                        <p class="cassette-label">Huéspedes</p>
-                        <div class="cassette-window">
-                            <span class="reel"></span>
-                            <span class="reel"></span>
-                        </div>
-                        <div class="tile-info"><p>3 registrados</p><b>03</b></div>
+                    <div class="porthole porthole-purple">02</div>
+                    <div>
+                        <small>Huéspedes</small>
+                        <h2>Pasajeros</h2>
+                        <p>3 a bordo</p>
                     </div>
                 </a>
             </article>
             <article class="tile">
                 <a href="incidencias.html">
-                    <div class="cassette">
-                        <p class="cassette-label">Incidencias</p>
-                        <div class="cassette-window">
-                            <span class="reel"></span>
-                            <span class="reel"></span>
-                        </div>
-                        <div class="tile-info"><p>2 abiertas</p><b>04</b></div>
+                    <div class="porthole porthole-cream">03</div>
+                    <div>
+                        <small>Incidencias</small>
+                        <h2>Averías</h2>
+                        <p>2 abiertas</p>
                     </div>
                 </a>
             </article>
             <article class="tile">
                 <a href="reservas.html">
-                    <div class="cassette">
-                        <p class="cassette-label">Reservas</p>
-                        <div class="cassette-window">
-                            <span class="reel"></span>
-                            <span class="reel"></span>
-                        </div>
-                        <div class="tile-info"><p>2 confirmadas</p><b>05</b></div>
+                    <div class="porthole ">04</div>
+                    <div>
+                        <small>Reservas</small>
+                        <h2>Vuelos</h2>
+                        <p>2 confirmadas</p>
                     </div>
                 </a>
             </article>

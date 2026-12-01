@@ -3,33 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Incidencias · Fundaula Hotel Galáctico</title>
-    <link rel="icon" type="image/svg+xml" href="img/cassette.svg">
+    <title>Averías a bordo · Fundaula Orbital</title>
+    <link rel="icon" type="image/svg+xml" href="img/logo/logo-icon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Rubik:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Exo+2:wght@400;600;800&display=swap">
     <link rel="stylesheet" href="css/incidencias.css">
 </head>
 <body>
 <div class="app">
     <aside class="sidebar">
         <div class="brand">
-            <div class="cassette">
-                <p class="cassette-label">Fundaula</p>
-                <div class="cassette-window">
-                    <span class="reel"></span>
-                    <span class="reel"></span>
-                </div>
-            </div>
-            <p class="brand-tagline">Hotel galáctico · Vol. 1</p>
+            <img class="brand-logo" src="img/logo/logo-icon.svg" alt="">
+            <p class="brand-name">Fundaula<span>ORBITAL</span></p>
         </div>
         <nav class="menu">
-            <p class="menu-title">Cara A</p>
-            <a href="menu.html"><span class="track">01</span>Inicio</a>
-            <a href="habitaciones.html"><span class="track">02</span>Habitaciones</a>
-            <a href="huespedes.html"><span class="track">03</span>Huéspedes</a>
-            <a href="incidencias.html" aria-current="page"><span class="track">04</span>Incidencias</a>
-            <a href="reservas.html"><span class="track">05</span>Reservas</a>
+            <a href="menu.html">Puente de mando<small>Inicio</small></a>
+            <a href="habitaciones.html">Cabinas<small>Habitaciones</small></a>
+            <a href="huespedes.html">Pasajeros<small>Huéspedes</small></a>
+            <a href="incidencias.html" aria-current="page">Averías a bordo<small>Incidencias</small></a>
+            <a href="reservas.html">Reservas de vuelo<small>Reservas</small></a>
         </nav>
         <div class="user">
             <p><strong>daniH</strong><br><small>Recepcionista</small></p>
@@ -41,23 +34,23 @@
     <main class="content">
         <section class="page-header">
             <hgroup>
-                <p class="subtitle">Track 04 · Gestión de</p>
-                <h1>Incidencias</h1>
+                <p class="subtitle">Incidencias</p>
+                <h1>Averías a bordo</h1>
             </hgroup>
             <div class="header-right">
                 <ul class="stats">
                     <li class="stat stat-purple"><b>2</b><span>Abiertas</span></li>
-                    <li class="stat stat-blue"><b>1</b><span>En curso</span></li>
-                    <li class="stat"><b>2</b><span>Cerradas</span></li>
+                    <li class="stat"><b>1</b><span>En curso</span></li>
+                    <li class="stat stat-cream"><b>2</b><span>Cerradas</span></li>
                 </ul>
-                <a class="btn btn-primary" href="incidencia-form.html">+ Nueva incidencia</a>
+                <a class="btn btn-primary" href="incidencia-form.html">+ Nueva avería</a>
             </div>
         </section>
 
-        <section class="label-card panel">
+        <section class="panel">
             <table class="data-table">
                 <thead>
-                    <tr><th>ID</th><th>Hab.</th><th>Estado</th><th>Prioridad</th><th>Descripción</th><th>Apertura</th><th>Cierre</th><th>Acciones</th></tr>
+                    <tr><th>ID</th><th>Cabina</th><th>Estado</th><th>Prioridad</th><th>Descripción</th><th>Apertura</th><th>Cierre</th><th>Acciones</th></tr>
                 </thead>
                 <tbody>
                     <tr>
