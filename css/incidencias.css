@@ -80,8 +80,8 @@ textarea {
     position: absolute;
     width: 1px;
     height: 1px;
-    overflow: hidden;
-    clip: rect(0 0 0 0);
+    overflow: hidden; /* Ocultar elemento en pantalla, pero lo siguen leyendo los lectores de pantalla */
+    clip: rect(0 0 0 0); /* Para mantenerlo invisible a la vista*/
     font-family: 'Orbitron', sans-serif;
     font-weight: 900;
     font-size: 22px;
@@ -353,7 +353,7 @@ h1 {
     border-color: var(--red);
 }
 
-/* ---------- Table ---------- */
+/* ---------- Listado (lista con grid en lugar de <table>) ---------- */
 .panel {
     color: var(--black);
     background: var(--white);
@@ -362,15 +362,23 @@ h1 {
     overflow-x: auto;
 }
 
-.data-table {
-    width: 100%;
-    border-collapse: collapse;
+/* La lista define las columnas; cada fila las hereda con subgrid
+   para que todas queden alineadas como en una tabla */
+.data-list {
+    display: grid;
+    grid-template-columns: auto auto auto auto 1fr auto auto auto;
     font-size: 15px;
 }
 
-.data-table th {
-    padding: 13px 14px;
-    text-align: left;
+.data-head,
+.data-row {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: subgrid;
+    align-items: center;
+}
+
+.data-head {
     font-size: 13px;
     font-weight: 800;
     letter-spacing: 1px;
@@ -379,12 +387,19 @@ h1 {
     background: var(--blue);
 }
 
-.data-table td {
+.data-head > div {
+    padding: 13px 14px;
+}
+
+.data-row > div {
     padding: 12px 14px;
+}
+
+.data-row {
     border-bottom: 1px solid var(--blue);
 }
 
-.data-table tr:last-child td {
+.data-row:last-child {
     border-bottom: none;
 }
 

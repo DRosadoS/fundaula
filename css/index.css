@@ -51,7 +51,7 @@ textarea {
     font-weight: 800;
     font-size: 16px;
     text-align: center;
-    white-space: nowrap;
+    white-space: nowrap; /* Impide saltos de linea automaticos */
     border-radius: 999px;
     border: 3px solid var(--purple);
     cursor: pointer;
@@ -128,7 +128,7 @@ textarea {
 
 .login-logo {
     display: block;
-    mix-blend-mode: screen;
+    mix-blend-mode: screen; /* Controla como se mezclan los colores de un elemento */
     width: 460px;
 }
 

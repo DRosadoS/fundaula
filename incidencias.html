@@ -47,63 +47,59 @@
         </section>
 
         <section class="panel">
-            <table class="data-table">
-                <thead>
-                    <tr><th>ID</th><th>Cabina</th><th>Estado</th><th>Prioridad</th><th>Descripción</th><th>Apertura</th><th>Cierre</th><th>Acciones</th></tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td class="cell-id">1</td>
-                        <td class="cell-room">101</td>
-                        <td><span class="pill pill-red">Abierta</span></td>
-                        <td><span class="stars" title="Prioridad Alta">★★★</span></td>
-                        <td>Fuga de agua grave en el baño</td>
-                        <td>19/05/26</td>
-                        <td>20/05/26</td>
-                        <td><div class="actions"><a class="action action-view" href="#" title="Ver" aria-label="Ver"><img src="img/icons/ver.svg" alt=""></a> <a class="action action-edit" href="incidencia-form.html" title="Editar" aria-label="Editar"><img src="img/icons/editar.svg" alt=""></a> <a class="action action-delete" href="#" title="Eliminar" aria-label="Eliminar"><img src="img/icons/eliminar.svg" alt=""></a></div></td>
-                    </tr>
-                    <tr>
-                        <td class="cell-id">2</td>
-                        <td class="cell-room">102</td>
-                        <td><span class="pill pill-yellow">En curso</span></td>
-                        <td><span class="stars" title="Prioridad Media">★★<span>★</span></span></td>
-                        <td>El aire acondicionado no enfría lo suficiente</td>
-                        <td>19/05/26</td>
-                        <td>20/05/26</td>
-                        <td><div class="actions"><a class="action action-view" href="#" title="Ver" aria-label="Ver"><img src="img/icons/ver.svg" alt=""></a> <a class="action action-edit" href="incidencia-form.html" title="Editar" aria-label="Editar"><img src="img/icons/editar.svg" alt=""></a> <a class="action action-delete" href="#" title="Eliminar" aria-label="Eliminar"><img src="img/icons/eliminar.svg" alt=""></a></div></td>
-                    </tr>
-                    <tr>
-                        <td class="cell-id">3</td>
-                        <td class="cell-room">103</td>
-                        <td><span class="pill pill-green">Cerrada</span></td>
-                        <td><span class="stars" title="Prioridad Baja">★<span>★★</span></span></td>
-                        <td>Bombilla de la mesita fundida y cambiada</td>
-                        <td>18/05/26</td>
-                        <td>22/05/26</td>
-                        <td><div class="actions"><a class="action action-view" href="#" title="Ver" aria-label="Ver"><img src="img/icons/ver.svg" alt=""></a> <a class="action action-edit" href="incidencia-form.html" title="Editar" aria-label="Editar"><img src="img/icons/editar.svg" alt=""></a> <a class="action action-delete" href="#" title="Eliminar" aria-label="Eliminar"><img src="img/icons/eliminar.svg" alt=""></a></div></td>
-                    </tr>
-                    <tr>
-                        <td class="cell-id">4</td>
-                        <td class="cell-room">201</td>
-                        <td><span class="pill pill-red">Abierta</span></td>
-                        <td><span class="stars" title="Prioridad Baja">★<span>★★</span></span></td>
-                        <td>Clavo suelto en cuadro de la habitación</td>
-                        <td>18/05/26</td>
-                        <td>22/05/26</td>
-                        <td><div class="actions"><a class="action action-view" href="#" title="Ver" aria-label="Ver"><img src="img/icons/ver.svg" alt=""></a> <a class="action action-edit" href="incidencia-form.html" title="Editar" aria-label="Editar"><img src="img/icons/editar.svg" alt=""></a> <a class="action action-delete" href="#" title="Eliminar" aria-label="Eliminar"><img src="img/icons/eliminar.svg" alt=""></a></div></td>
-                    </tr>
-                    <tr>
-                        <td class="cell-id">6</td>
-                        <td class="cell-room">201</td>
-                        <td><span class="pill pill-green">Cerrada</span></td>
-                        <td><span class="stars" title="Prioridad Media">★★<span>★</span></span></td>
-                        <td>Mando de la TV sin pilas</td>
-                        <td>30/12/20</td>
-                        <td>—</td>
-                        <td><div class="actions"><a class="action action-view" href="#" title="Ver" aria-label="Ver"><img src="img/icons/ver.svg" alt=""></a> <a class="action action-edit" href="incidencia-form.html" title="Editar" aria-label="Editar"><img src="img/icons/editar.svg" alt=""></a> <a class="action action-delete" href="#" title="Eliminar" aria-label="Eliminar"><img src="img/icons/eliminar.svg" alt=""></a></div></td>
-                    </tr>
-                </tbody>
-            </table>
+            <ul class="data-list">
+                <li class="data-head"><div>ID</div><div>Cabina</div><div>Estado</div><div>Prioridad</div><div>Descripción</div><div>Apertura</div><div>Cierre</div><div>Acciones</div></li>
+                <li class="data-row">
+                    <div class="cell-id" data-label="ID">1</div>
+                    <div class="cell-room" data-label="Cabina">101</div>
+                    <div data-label="Estado"><span class="pill pill-red">Abierta</span></div>
+                    <div data-label="Prioridad"><span class="stars" title="Prioridad Alta">★★★</span></div>
+                    <div data-label="Descripción">Fuga de agua grave en el baño</div>
+                    <div data-label="Apertura">19/05/26</div>
+                    <div data-label="Cierre">20/05/26</div>
+                    <div data-label="Acciones"><div class="actions"><a class="action action-view" href="#" title="Ver" aria-label="Ver"><img src="img/icons/ver.svg" alt=""></a> <a class="action action-edit" href="incidencia-form.html" title="Editar" aria-label="Editar"><img src="img/icons/editar.svg" alt=""></a> <a class="action action-delete" href="#" title="Eliminar" aria-label="Eliminar"><img src="img/icons/eliminar.svg" alt=""></a></div></div>
+                </li>
+                <li class="data-row">
+                    <div class="cell-id" data-label="ID">2</div>
+                    <div class="cell-room" data-label="Cabina">102</div>
+                    <div data-label="Estado"><span class="pill pill-yellow">En curso</span></div>
+                    <div data-label="Prioridad"><span class="stars" title="Prioridad Media">★★<span>★</span></span></div>
+                    <div data-label="Descripción">El aire acondicionado no enfría lo suficiente</div>
+                    <div data-label="Apertura">19/05/26</div>
+                    <div data-label="Cierre">20/05/26</div>
+                    <div data-label="Acciones"><div class="actions"><a class="action action-view" href="#" title="Ver" aria-label="Ver"><img src="img/icons/ver.svg" alt=""></a> <a class="action action-edit" href="incidencia-form.html" title="Editar" aria-label="Editar"><img src="img/icons/editar.svg" alt=""></a> <a class="action action-delete" href="#" title="Eliminar" aria-label="Eliminar"><img src="img/icons/eliminar.svg" alt=""></a></div></div>
+                </li>
+                <li class="data-row">
+                    <div class="cell-id" data-label="ID">3</div>
+                    <div class="cell-room" data-label="Cabina">103</div>
+                    <div data-label="Estado"><span class="pill pill-green">Cerrada</span></div>
+                    <div data-label="Prioridad"><span class="stars" title="Prioridad Baja">★<span>★★</span></span></div>
+                    <div data-label="Descripción">Bombilla de la mesita fundida y cambiada</div>
+                    <div data-label="Apertura">18/05/26</div>
+                    <div data-label="Cierre">22/05/26</div>
+                    <div data-label="Acciones"><div class="actions"><a class="action action-view" href="#" title="Ver" aria-label="Ver"><img src="img/icons/ver.svg" alt=""></a> <a class="action action-edit" href="incidencia-form.html" title="Editar" aria-label="Editar"><img src="img/icons/editar.svg" alt=""></a> <a class="action action-delete" href="#" title="Eliminar" aria-label="Eliminar"><img src="img/icons/eliminar.svg" alt=""></a></div></div>
+                </li>
+                <li class="data-row">
+                    <div class="cell-id" data-label="ID">4</div>
+                    <div class="cell-room" data-label="Cabina">201</div>
+                    <div data-label="Estado"><span class="pill pill-red">Abierta</span></div>
+                    <div data-label="Prioridad"><span class="stars" title="Prioridad Baja">★<span>★★</span></span></div>
+                    <div data-label="Descripción">Clavo suelto en cuadro de la habitación</div>
+                    <div data-label="Apertura">18/05/26</div>
+                    <div data-label="Cierre">22/05/26</div>
+                    <div data-label="Acciones"><div class="actions"><a class="action action-view" href="#" title="Ver" aria-label="Ver"><img src="img/icons/ver.svg" alt=""></a> <a class="action action-edit" href="incidencia-form.html" title="Editar" aria-label="Editar"><img src="img/icons/editar.svg" alt=""></a> <a class="action action-delete" href="#" title="Eliminar" aria-label="Eliminar"><img src="img/icons/eliminar.svg" alt=""></a></div></div>
+                </li>
+                <li class="data-row">
+                    <div class="cell-id" data-label="ID">6</div>
+                    <div class="cell-room" data-label="Cabina">201</div>
+                    <div data-label="Estado"><span class="pill pill-green">Cerrada</span></div>
+                    <div data-label="Prioridad"><span class="stars" title="Prioridad Media">★★<span>★</span></span></div>
+                    <div data-label="Descripción">Mando de la TV sin pilas</div>
+                    <div data-label="Apertura">30/12/20</div>
+                    <div data-label="Cierre">—</div>
+                    <div data-label="Acciones"><div class="actions"><a class="action action-view" href="#" title="Ver" aria-label="Ver"><img src="img/icons/ver.svg" alt=""></a> <a class="action action-edit" href="incidencia-form.html" title="Editar" aria-label="Editar"><img src="img/icons/editar.svg" alt=""></a> <a class="action action-delete" href="#" title="Eliminar" aria-label="Eliminar"><img src="img/icons/eliminar.svg" alt=""></a></div></div>
+                </li>
+            </ul>
         </section>
     </main>
 </div>
