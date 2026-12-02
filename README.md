@@ -131,26 +131,24 @@ Elegí esta imagen por tres motivos:
 - Objetivos táctiles de al menos 40 px y foco visible con teclado.
 - HTML semántico: `aside`, `nav`, `main`, `section`, `table` con `thead` y `tbody`, `hgroup` y listas.
 
-## 8. Responsive (móvil primero)
+## 8. Mockup móvil (propuesta)
 
-La web se adapta a tablet y móvil solo con CSS (media queries, flex y grid), sin JavaScript. Hay dos puntos de corte: **1100 px** (tablet) y **720 px** (móvil). El móvil es el diseño al que más cuidado le he dedicado.
+La web final está pensada para escritorio (`min-width: 1280px`) y no tiene adaptación a móvil. Como propuesta para una futura versión móvil, la carpeta `mockups-responsive/imagenes/` contiene **imágenes** del diseño en un teléfono, sin código y sin modificar el sitio:
 
-- **Menú:** el lateral pasa a una barra superior fija con el logo, el usuario y «Salir», y debajo las secciones como botones redondos que se deslizan con el dedo. La página actual sigue en morado.
-- **Cabecera:** el título, los tres contadores en fila y el botón principal a todo el ancho, fácil de pulsar con el pulgar.
-- **Tablas:** en móvil cada fila de `reservas.html` e `incidencias.html` pasa a ser una **tarjeta**, con su etiqueta sobre cada dato (`data-label` en el HTML) y los tres botones de acción grandes abajo. Así no hay scroll horizontal ni texto minúsculo.
-- **Tarjetas y menú de inicio:** las cabinas y los pasajeros pasan a 2 columnas en tablet y 1 en móvil. Los cuatro accesos de `menu.html` quedan en 2 × 2.
-- **Formularios:** una sola columna, campos de 52 px de alto y los botones a todo el ancho, con «Guardar» arriba.
-- **Avisos:** el aviso rojo apila sus botones a todo el ancho.
-- **Acceso:** el logo, el texto y el formulario se centran en una columna.
-- **Táctil:** los botones de acción miden al menos 46 px.
-- **Texto:** el cuerpo baja a 16 px y los campos usan 16 px o más, para que el móvil no haga zoom al escribir.
-- **Créditos:** por espacio, el texto de créditos del fondo se oculta en tablet y móvil.
+- `00-vista-general.png`: todas las pantallas juntas.
+- `01-acceso.png`, `02-inicio-menu-cerrado.png`, `03-menu-desplegable.png`, `04-reservas.png`, `05-averias.png`, `06-cabinas.png`, `07-formulario.png` y `08-aviso-error.png`: una imagen por pantalla.
+
+Puntos principales de la propuesta:
+
+- **Menú desplegable:** una barra superior con el logo y un botón de tres rayas, que pasa a «X» al abrirse. El panel baja por encima del contenido con las cinco secciones como botones grandes y la tarjeta del usuario con «Salir».
+- **Tablas en tarjetas:** cada fila de reservas y averías pasa a ser una tarjeta con la etiqueta sobre cada dato, y los tres iconos de acción grandes abajo.
+- **Resto:** listas de cabinas y pasajeros en una columna, accesos en 2 × 2, formularios en una columna con campos altos y botones a todo el ancho, y avisos con los botones apilados.
 
 ## 9. Cómo verla
 
 No hace falta instalar nada. Abre `index.html` en el navegador (necesita conexión para cargar las tipografías de Google Fonts). Desde ahí se navega por el resto de páginas con el menú lateral.
 
-Se adapta a escritorio, tablet y móvil.
+La web final es para escritorio. Para ver la propuesta móvil, mira las imágenes de `mockups-responsive/imagenes/`.
 
 ## 10. Notas
 

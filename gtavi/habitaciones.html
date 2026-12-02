@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habitaciones · Hotel Fundaula</title>
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;0,900;1,700;1,800;1,900&family=Yellowtail&display=swap">
+    <link rel="stylesheet" href="css/habitaciones.css">
+</head>
+<body>
+<div class="app">
+    <header class="top">
+        <a class="logo" href="menu.html"><span class="logo-tag">HOTEL</span><span class="logo-script">Fundaula</span></a>
+        <nav class="nav">
+            <a href="habitaciones.html" aria-current="page">Habitaciones</a>
+            <a href="huespedes.html">Huéspedes</a>
+            <a href="incidencias.html">Incidencias</a>
+            <a href="reservas.html">Reservas</a>
+        </nav>
+        <div class="user">
+            <span class="avatar">DH</span>
+            <p><b>daniH</b><small>Recepcionista</small></p>
+            <a class="btn btn-red btn-small" href="index.html">Salir</a>
+        </div>
+    </header>
+    <main class="content">
+        <section class="page-head">
+            <hgroup>
+                <p class="kicker">Lista de</p>
+                <h1>Habitaciones</h1>
+            </hgroup>
+            <ul class="stats">
+                <li class="stat"><b>3</b><span>Disponibles</span></li>
+                <li class="stat stat-purple"><b>2</b><span>Ocupadas</span></li>
+                <li class="stat stat-cream"><b>1</b><span>Limpieza</span></li>
+                <li class="stat stat-white"><b>1</b><span>Mantenim.</span></li>
+            </ul>
+            <a class="btn btn-green" href="habitacion-form.html">+ Nueva habitación</a>
+        </section>
+
+        <section class="panel">
+            <table class="data-table">
+                <thead>
+                    <tr><th>ID</th><th>Nº</th><th>Tipo</th><th>Precio</th><th>Estado</th><th>Orientación</th><th>Acciones</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="cell-id">#1</td>
+                        <td class="cell-num">101</td>
+                        <td>Individual</td>
+                        <td class="cell-price">45,50 <small>€/noche</small></td>
+                        <td><span class="pill pill-blue">Disponible</span></td>
+                        <td>Interior</td>
+                        <td><div class="actions"><a class="action action-view" href="#">Ver</a><a class="action action-edit" href="habitacion-form.html">Editar</a><a class="action action-delete" href="#">Eliminar</a></div></td>
+                    </tr>
+                    <tr>
+                        <td class="cell-id">#2</td>
+                        <td class="cell-num">102</td>
+                        <td>Doble</td>
+                        <td class="cell-price">75,00 <small>€/noche</small></td>
+                        <td><span class="pill pill-purple">Ocupada</span></td>
+                        <td>Exterior</td>
+                        <td><div class="actions"><a class="action action-view" href="#">Ver</a><a class="action action-edit" href="habitacion-form.html">Editar</a><a class="action action-delete" href="#">Eliminar</a></div></td>
+                    </tr>
+                    <tr>
+                        <td class="cell-id">#3</td>
+                        <td class="cell-num">103</td>
+                        <td>Doble</td>
+                        <td class="cell-price">75,00 <small>€/noche</small></td>
+                        <td><span class="pill pill-cream">Limpieza</span></td>
+                        <td>Interior</td>
+                        <td><div class="actions"><a class="action action-view" href="#">Ver</a><a class="action action-edit" href="habitacion-form.html">Editar</a><a class="action action-delete" href="#">Eliminar</a></div></td>
+                    </tr>
+                    <tr>
+                        <td class="cell-id">#4</td>
+                        <td class="cell-num">201</td>
+                        <td>Suite</td>
+                        <td class="cell-price">150,00 <small>€/noche</small></td>
+                        <td><span class="pill pill-blue">Disponible</span></td>
+                        <td>Exterior</td>
+                        <td><div class="actions"><a class="action action-view" href="#">Ver</a><a class="action action-edit" href="habitacion-form.html">Editar</a><a class="action action-delete" href="#">Eliminar</a></div></td>
+                    </tr>
+                    <tr>
+                        <td class="cell-id">#5</td>
+                        <td class="cell-num">202</td>
+                        <td>Individual</td>
+                        <td class="cell-price">50,00 <small>€/noche</small></td>
+                        <td><span class="pill pill-outline">Mantenimiento</span></td>
+                        <td>Interior</td>
+                        <td><div class="actions"><a class="action action-view" href="#">Ver</a><a class="action action-edit" href="habitacion-form.html">Editar</a><a class="action action-delete" href="#">Eliminar</a></div></td>
+                    </tr>
+                    <tr>
+                        <td class="cell-id">#6</td>
+                        <td class="cell-num">203</td>
+                        <td>Doble</td>
+                        <td class="cell-price">80,00 <small>€/noche</small></td>
+                        <td><span class="pill pill-blue">Disponible</span></td>
+                        <td>Exterior</td>
+                        <td><div class="actions"><a class="action action-view" href="#">Ver</a><a class="action action-edit" href="habitacion-form.html">Editar</a><a class="action action-delete" href="#">Eliminar</a></div></td>
+                    </tr>
+                    <tr>
+                        <td class="cell-id">#7</td>
+                        <td class="cell-num">301</td>
+                        <td>Suite</td>
+                        <td class="cell-price">180,00 <small>€/noche</small></td>
+                        <td><span class="pill pill-purple">Ocupada</span></td>
+                        <td>Exterior</td>
+                        <td><div class="actions"><a class="action action-view" href="#">Ver</a><a class="action action-edit" href="habitacion-form.html">Editar</a><a class="action action-delete" href="#">Eliminar</a></div></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <footer class="hints">
+        <a class="btn btn-yellow btn-small" href="menu.html">&larr; Volver al menú</a>
+        <div class="hints-keys">
+            <a class="hint" href="habitacion-form.html"><span class="key">N</span>Nueva</a>
+            <span class="hint"><span class="key">ENTER</span>Ver</span>
+            <a class="hint" href="menu.html"><span class="key">ESC</span>Volver</a>
+        </div>
+    </footer>
+</div>
+</body>
+</html>

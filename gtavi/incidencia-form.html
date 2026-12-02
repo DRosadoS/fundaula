@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nueva incidencia · Hotel Fundaula</title>
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;0,900;1,700;1,800;1,900&family=Yellowtail&display=swap">
+    <link rel="stylesheet" href="css/incidencia-form.css">
+</head>
+<body>
+<div class="app">
+    <header class="top">
+        <a class="logo" href="menu.html"><span class="logo-tag">HOTEL</span><span class="logo-script">Fundaula</span></a>
+        <nav class="nav">
+            <a href="habitaciones.html">Habitaciones</a>
+            <a href="huespedes.html">Huéspedes</a>
+            <a href="incidencias.html" aria-current="page">Incidencias</a>
+            <a href="reservas.html">Reservas</a>
+        </nav>
+        <div class="user">
+            <span class="avatar">DH</span>
+            <p><b>daniH</b><small>Recepcionista</small></p>
+            <a class="btn btn-red btn-small" href="index.html">Salir</a>
+        </div>
+    </header>
+    <main class="content">
+        <section class="form-page">
+            <div class="form-intro">
+                <hgroup>
+                    <p class="kicker">Formulario</p>
+                    <h1>Nueva<br>incidencia</h1>
+                </hgroup>
+                <p class="form-lead">Reporta un problema en una habitación e indica su prioridad para el equipo de mantenimiento.</p>
+                <ul class="steps">
+                <li class="done">Habitación afectada</li>
+                <li class="done">Prioridad</li>
+                <li>Descripción y fechas</li>
+                </ul>
+            </div>
+
+            <form class="form-card" action="incidencias.html" method="get">
+                <div class="form-card-head">
+                    <h2>Datos de la incidencia</h2>
+                    <span class="form-step">Paso 3 / 3</span>
+                </div>
+                <div class="fields">
+                    <div class="field"><label for="room">Habitación</label><select id="room" name="room"><option>101</option><option>102</option><option>103</option><option>201</option><option>202</option><option>203</option><option>301</option></select></div>
+                    <div class="field"><label for="state">Estado</label><select id="state" name="state"><option>Abierta</option><option>En curso</option><option>Cerrada</option></select></div>
+                    <fieldset class="segmented field-wide">
+                        <legend>Prioridad</legend>
+                        <div class="segmented-options">
+                            <div><input class="low" type="radio" id="p-low" name="priority" value="baja" checked><label for="p-low">Baja<span>★</span></label></div>
+                            <div><input class="mid" type="radio" id="p-mid" name="priority" value="media"><label for="p-mid">Media<span>★★</span></label></div>
+                            <div><input class="high" type="radio" id="p-high" name="priority" value="alta"><label for="p-high">Alta<span>★★★</span></label></div>
+                        </div>
+                    </fieldset>
+                    <div class="field field-wide"><label for="desc">Descripción</label><textarea id="desc" name="desc" placeholder="Describe la incidencia…"></textarea></div>
+                    <div class="field"><label for="open">Fecha de apertura</label><input type="date" id="open" name="open" value="2026-12-01"></div>
+                    <div class="field"><label for="close">Fecha de cierre</label><input type="date" id="close" name="close"></div>
+                </div>
+                <div class="form-buttons">
+                    <button class="btn btn-green" type="submit">Guardar</button>
+                    <a class="btn btn-yellow" href="incidencias.html">Volver</a>
+                </div>
+            </form>
+        </section>
+    </main>
+    <footer class="hints">
+        <div class="hints-keys">
+            <span class="hint"><span class="key">TAB</span>Siguiente campo</span>
+            <span class="hint"><span class="key">ENTER</span>Guardar</span>
+            <a class="hint" href="incidencias.html"><span class="key">ESC</span>Volver</a>
+        </div>
+    </footer>
+</div>
+</body>
+</html>

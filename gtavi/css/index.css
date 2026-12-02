@@ -1,0 +1,374 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* index.html · Acceso de usuarios (login) */
+
+/* ---------- Paleta (img/paletacolores.png) + colores de botones ---------- */
+:root {
+    --purple: #A200FF;
+    --blue: #0E6BA8;
+    --cream: #FFEEC7;
+    --white: #F9F9F9;
+    --black: #000000;
+    --green: #22C55E;
+    --yellow: #FFD60A;
+    --red: #E5202E;
+    --ink: rgba(3, 2, 14, .8);
+    --font-title: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+    --font-script: 'Yellowtail', cursive;
+}
+
+/* ---------- Base: cielo de atardecer con lineas de escaneo ---------- */
+body {
+    min-width: 1280px;
+    min-height: 100vh;
+    font-family: var(--font-title);
+    font-size: 20px;
+    color: var(--white);
+    background:
+        repeating-linear-gradient(0deg, rgba(0, 0, 0, .16) 0 1px, transparent 1px 4px),
+        linear-gradient(180deg, #000 0%, #020d1c 12%, #08467a 42%, #4a1cc7 68%, #a617ff 88%, #5a0aa8 100%) fixed;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+/* ---------- Ciudad al fondo (sol, edificios y palmeras) ---------- */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background: url("../img/ciudad.svg") center bottom / 100% 46vh no-repeat;
+}
+
+/* ---------- Botones: verde = confirmar, amarillo = editar/volver, rojo = peligro ---------- */
+.btn {
+    display: inline-block;
+    padding: 14px 38px;
+    font-family: var(--font-title);
+    font-size: 30px;
+    font-weight: 800;
+    font-style: normal;
+    letter-spacing: 1px;
+    line-height: 1.1;
+    text-align: center;
+    text-transform: uppercase;
+    white-space: nowrap;
+    color: var(--black);
+    background: var(--green);
+    border: 3px solid var(--green);
+    box-shadow: 7px 7px 0 #0b6b30;
+    transform: skewX(-12deg);
+    cursor: pointer;
+}
+
+.btn:hover {
+    filter: brightness(1.1);
+    transform: skewX(-12deg) translate(-2px, -2px);
+}
+
+.btn:focus-visible {
+    outline: 3px solid var(--white);
+    outline-offset: 4px;
+}
+
+.btn-green {
+    background: var(--green);
+    border-color: var(--green);
+    box-shadow: 7px 7px 0 #0b6b30;
+}
+
+.btn-yellow {
+    color: var(--black);
+    background: var(--yellow);
+    border-color: var(--yellow);
+    box-shadow: 7px 7px 0 #8a6f00;
+}
+
+.btn-red {
+    color: var(--white);
+    background: var(--red);
+    border-color: var(--red);
+    box-shadow: 7px 7px 0 #6e0c14;
+}
+
+.btn-small {
+    padding: 6px 20px;
+    font-size: 20px;
+    box-shadow: 4px 4px 0 #0b6b30;
+}
+
+.btn-small.btn-red {
+    box-shadow: 4px 4px 0 #6e0c14;
+}
+
+.btn-small.btn-yellow {
+    box-shadow: 4px 4px 0 #8a6f00;
+}
+
+/* ---------- Logotipo ---------- */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.logo-tag {
+    padding: 4px 20px;
+    font-size: 28px;
+    font-weight: 800;
+    font-style: italic;
+    letter-spacing: 7px;
+    color: var(--white);
+    background: var(--purple);
+    transform: skewX(-12deg);
+}
+
+.logo-script {
+    font-family: var(--font-script);
+    font-size: 56px;
+    line-height: 1;
+    color: var(--cream);
+    text-shadow: 2px 2px 0 var(--purple), 0 0 18px rgba(162, 0, 255, .8);
+}
+
+/* ---------- Acceso: collage a la izquierda y formulario a la derecha ---------- */
+.login {
+    position: relative;
+    z-index: 1;
+    min-height: 100vh;
+    padding: 50px 80px 100px;
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.collage {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(12, 52px);
+}
+
+.c-hotel {
+    grid-column: 1 / 9;
+    grid-row: 1 / 10;
+    background: #000 url("../img/hotel-escena.svg") center / cover;
+    border: 5px solid var(--cream);
+    box-shadow: 10px 10px 0 rgba(0, 0, 0, .55);
+    transform: rotate(-2deg);
+}
+
+.c-pool {
+    position: relative;
+    grid-column: 7 / 13;
+    grid-row: 1 / 6;
+    z-index: 2;
+    background: #000 url("../img/piscina.svg") center / cover;
+    border: 5px solid var(--cream);
+    box-shadow: 10px 10px 0 rgba(0, 0, 0, .55);
+    transform: rotate(2deg);
+}
+
+.c-pool span {
+    position: absolute;
+    left: 22px;
+    bottom: 12px;
+    font-family: var(--font-script);
+    font-size: 58px;
+    color: var(--cream);
+    text-shadow: 2px 3px 0 #000;
+}
+
+.c-room {
+    grid-column: 5 / 12;
+    grid-row: 8 / 12;
+    z-index: 3;
+    padding: 0 26px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    background: #000;
+    border: 5px solid var(--cream);
+    box-shadow: 10px 10px 0 rgba(0, 0, 0, .55);
+    transform: rotate(-4deg);
+}
+
+.c-room::before {
+    content: "";
+    position: absolute;
+}
+
+.c-room-bar {
+    height: 46px;
+    margin: 0 -26px 14px;
+    background: var(--purple);
+}
+
+.c-room-info {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+}
+
+.c-room-info b {
+    font-size: 110px;
+    font-weight: 900;
+    line-height: .8;
+}
+
+.c-room-info span {
+    text-align: right;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.c-room-info em {
+    display: block;
+    font-family: var(--font-script);
+    font-size: 42px;
+    font-style: normal;
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+.c-checkin {
+    grid-column: 1 / 6;
+    grid-row: 10 / 13;
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--black);
+    background: var(--cream);
+    border: 5px solid #000;
+    box-shadow: 0 0 0 3px var(--cream), 10px 10px 0 rgba(0, 0, 0, .55);
+    transform: rotate(-3deg);
+}
+
+.c-checkin b {
+    font-size: 68px;
+    font-weight: 900;
+    font-style: italic;
+    line-height: .9;
+}
+
+.c-checkin span {
+    font-size: 60px;
+    font-weight: 900;
+    font-style: italic;
+    line-height: .9;
+    color: var(--purple);
+}
+
+.login-side {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.brand-big {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.brand-big .logo-tag {
+    font-size: 32px;
+}
+
+.brand-big .logo-script {
+    margin-top: -22px;
+    font-size: 150px;
+}
+
+.login-card {
+    padding: 36px 42px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background: #05040e;
+    border: 2px solid #3a3a46;
+    box-shadow: 16px 16px 0 #5a00a8;
+}
+
+.login-card h2 {
+    font-size: 48px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.field label {
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--cream);
+}
+
+.field input {
+    height: 62px;
+    padding: 0 20px;
+    font-size: 28px;
+    color: var(--white);
+    background: #101119;
+    border: 2px solid #4a4a56;
+}
+
+.field input:focus {
+    background: #14002a;
+    border: 3px solid var(--purple);
+    outline: none;
+}
+
+.login-card .btn {
+    align-self: stretch;
+    margin: 8px 12px 6px 0;
+}
+
+.loading {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--cream);
+}
+
+.spinner {
+    width: 38px;
+    height: 38px;
+    border: 5px solid #3a3a46;
+    border-top-color: var(--purple);
+    border-radius: 50%;
+}

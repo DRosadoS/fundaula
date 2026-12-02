@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservas · Hotel Fundaula</title>
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;0,900;1,700;1,800;1,900&family=Yellowtail&display=swap">
+    <link rel="stylesheet" href="css/reservas.css">
+</head>
+<body>
+<div class="app">
+    <header class="top">
+        <a class="logo" href="menu.html"><span class="logo-tag">HOTEL</span><span class="logo-script">Fundaula</span></a>
+        <nav class="nav">
+            <a href="habitaciones.html">Habitaciones</a>
+            <a href="huespedes.html">Huéspedes</a>
+            <a href="incidencias.html">Incidencias</a>
+            <a href="reservas.html" aria-current="page">Reservas</a>
+        </nav>
+        <div class="user">
+            <span class="avatar">DH</span>
+            <p><b>daniH</b><small>Recepcionista</small></p>
+            <a class="btn btn-red btn-small" href="index.html">Salir</a>
+        </div>
+    </header>
+    <main class="content">
+        <section class="page-head">
+            <hgroup>
+                <p class="kicker">Lista de</p>
+                <h1>Reservas</h1>
+            </hgroup>
+            <ul class="stats">
+                <li class="stat"><b>2</b><span>Confirmadas</span></li>
+                <li class="stat stat-cream"><b>1</b><span>Pendientes</span></li>
+                <li class="stat stat-white"><b>1</b><span>Canceladas</span></li>
+            </ul>
+            <a class="btn btn-green" href="reserva-form.html">+ Nueva reserva</a>
+        </section>
+
+        <section class="panel">
+            <table class="data-table">
+                <thead>
+                    <tr><th>ID</th><th>Hab.</th><th>Estancia</th><th>Huésped</th><th>Pensión</th><th>Estado</th><th>Pers.</th><th>Observaciones</th><th>Acciones</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="cell-id">#1</td>
+                        <td class="cell-num">101</td>
+                        <td class="cell-date">01 JUN 26<i>&rarr;</i>05 JUN 26</td>
+                        <td>Fulanito<span class="subtext">Perez Martin</span></td>
+                        <td>Alojamiento</td>
+                        <td><span class="pill pill-blue">Confirmada</span></td>
+                        <td class="cell-strong">1</td>
+                        <td class="muted">Quiere una habitación individual.</td>
+                        <td><div class="actions"><a class="action action-view" href="#">Ver</a><a class="action action-edit" href="reserva-form.html">Editar</a><a class="action action-delete" href="#">Eliminar</a></div></td>
+                    </tr>
+                    <tr>
+                        <td class="cell-id">#3</td>
+                        <td class="cell-num">201</td>
+                        <td class="cell-date">01 JUL 26<i>&rarr;</i>10 JUL 26</td>
+                        <td>Sotanito<span class="subtext">Lopez Hernandez</span></td>
+                        <td>Completa</td>
+                        <td><span class="pill pill-cream">Pendiente</span></td>
+                        <td class="cell-strong">2</td>
+                        <td class="muted">Cliente VIP. Check-in posterior.</td>
+                        <td><div class="actions"><a class="action action-view" href="#">Ver</a><a class="action action-edit" href="reserva-form.html">Editar</a><a class="action action-delete" href="#">Eliminar</a></div></td>
+                    </tr>
+                    <tr>
+                        <td class="cell-id">#4</td>
+                        <td class="cell-num">301</td>
+                        <td class="cell-date">20 JUN 26<i>&rarr;</i>25 JUN 26</td>
+                        <td>Menganita<span class="subtext">Smith Reverte</span></td>
+                        <td>Alojamiento</td>
+                        <td><span class="pill pill-blue">Confirmada</span></td>
+                        <td class="cell-strong">1</td>
+                        <td class="muted">Desayuno en la cama.</td>
+                        <td><div class="actions"><a class="action action-view" href="#">Ver</a><a class="action action-edit" href="reserva-form.html">Editar</a><a class="action action-delete" href="#">Eliminar</a></div></td>
+                    </tr>
+                    <tr>
+                        <td class="cell-id">#5</td>
+                        <td class="cell-num">103</td>
+                        <td class="cell-date">12 AGO 26<i>&rarr;</i>19 AGO 26</td>
+                        <td>Fulanito<span class="subtext">Perez Martin</span></td>
+                        <td>Media</td>
+                        <td><span class="pill pill-ghost">Cancelada</span></td>
+                        <td class="cell-strong">2</td>
+                        <td class="muted">Cancelada por motivos personales.</td>
+                        <td><div class="actions"><a class="action action-view" href="#">Ver</a><a class="action action-edit" href="reserva-form.html">Editar</a><a class="action action-delete" href="#">Eliminar</a></div></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <footer class="hints">
+        <a class="btn btn-yellow btn-small" href="menu.html">&larr; Volver al menú</a>
+        <div class="hints-keys">
+            <a class="hint" href="reserva-form.html"><span class="key">N</span>Nueva</a>
+            <span class="hint"><span class="key">ENTER</span>Ver</span>
+            <a class="hint" href="menu.html"><span class="key">ESC</span>Volver</a>
+        </div>
+    </footer>
+</div>
+</body>
+</html>

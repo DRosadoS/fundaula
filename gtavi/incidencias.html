@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Incidencias · Hotel Fundaula</title>
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;0,900;1,700;1,800;1,900&family=Yellowtail&display=swap">
+    <link rel="stylesheet" href="css/incidencias.css">
+</head>
+<body>
+<div class="app">
+    <header class="top">
+        <a class="logo" href="menu.html"><span class="logo-tag">HOTEL</span><span class="logo-script">Fundaula</span></a>
+        <nav class="nav">
+            <a href="habitaciones.html">Habitaciones</a>
+            <a href="huespedes.html">Huéspedes</a>
+            <a href="incidencias.html" aria-current="page">Incidencias</a>
+            <a href="reservas.html">Reservas</a>
+        </nav>
+        <div class="user">
+            <span class="avatar">DH</span>
+            <p><b>daniH</b><small>Recepcionista</small></p>
+            <a class="btn btn-red btn-small" href="index.html">Salir</a>
+        </div>
+    </header>
+    <main class="content">
+        <section class="page-head">
+            <hgroup>
+                <p class="kicker">Lista de</p>
+                <h1>Incidencias</h1>
+            </hgroup>
+            <ul class="stats">
+                <li class="stat stat-purple"><b>2</b><span>Abiertas</span></li>
+                <li class="stat stat-cream"><b>1</b><span>En curso</span></li>
+                <li class="stat stat-white"><b>2</b><span>Cerradas</span></li>
+            </ul>
+            <a class="btn btn-green" href="incidencia-form.html">+ Nueva incidencia</a>
+        </section>
+
+        <section class="panel">
+            <table class="data-table">
+                <thead>
+                    <tr><th>ID</th><th>Hab.</th><th>Estado</th><th>Prioridad</th><th>Descripción</th><th>Apertura</th><th>Cierre</th><th>Acciones</th></tr>
+                </thead>
+                <tbody>
+                    <tr class="row-open">
+                        <td class="cell-id">#1</td>
+                        <td class="cell-num">101</td>
+                        <td><span class="pill pill-purple">Abierta</span></td>
+                        <td class="stars">★★★</td>
+                        <td>Fuga de agua grave en el baño</td>
+                        <td class="cell-date">19 MAY 26</td>
+                        <td class="cell-date">20 MAY 26</td>
+                        <td><div class="actions"><a class="action action-view" href="#">Ver</a><a class="action action-edit" href="incidencia-form.html">Editar</a><a class="action action-delete" href="#">Eliminar</a></div></td>
+                    </tr>
+                    <tr>
+                        <td class="cell-id">#2</td>
+                        <td class="cell-num">102</td>
+                        <td><span class="pill pill-cream">En curso</span></td>
+                        <td class="stars">★★<span>★</span></td>
+                        <td>El aire acondicionado no enfría lo suficiente</td>
+                        <td class="cell-date">19 MAY 26</td>
+                        <td class="cell-date">20 MAY 26</td>
+                        <td><div class="actions"><a class="action action-view" href="#">Ver</a><a class="action action-edit" href="incidencia-form.html">Editar</a><a class="action action-delete" href="#">Eliminar</a></div></td>
+                    </tr>
+                    <tr>
+                        <td class="cell-id">#3</td>
+                        <td class="cell-num">103</td>
+                        <td><span class="pill pill-ghost">Cerrada</span></td>
+                        <td class="stars">★<span>★★</span></td>
+                        <td>Bombilla de la mesita fundida y cambiada</td>
+                        <td class="cell-date">18 MAY 26</td>
+                        <td class="cell-date">22 MAY 26</td>
+                        <td><div class="actions"><a class="action action-view" href="#">Ver</a><a class="action action-edit" href="incidencia-form.html">Editar</a><a class="action action-delete" href="#">Eliminar</a></div></td>
+                    </tr>
+                    <tr>
+                        <td class="cell-id">#4</td>
+                        <td class="cell-num">201</td>
+                        <td><span class="pill pill-purple">Abierta</span></td>
+                        <td class="stars">★<span>★★</span></td>
+                        <td>Clavo suelto en cuadro de la habitación</td>
+                        <td class="cell-date">18 MAY 26</td>
+                        <td class="cell-date">22 MAY 26</td>
+                        <td><div class="actions"><a class="action action-view" href="#">Ver</a><a class="action action-edit" href="incidencia-form.html">Editar</a><a class="action action-delete" href="#">Eliminar</a></div></td>
+                    </tr>
+                    <tr>
+                        <td class="cell-id">#6</td>
+                        <td class="cell-num">201</td>
+                        <td><span class="pill pill-ghost">Cerrada</span></td>
+                        <td class="stars">★★<span>★</span></td>
+                        <td>Mando de la TV sin pilas</td>
+                        <td class="cell-date">30 DIC 20</td>
+                        <td class="cell-date">—</td>
+                        <td><div class="actions"><a class="action action-view" href="#">Ver</a><a class="action action-edit" href="incidencia-form.html">Editar</a><a class="action action-delete" href="#">Eliminar</a></div></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <footer class="hints">
+        <a class="btn btn-yellow btn-small" href="menu.html">&larr; Volver al menú</a>
+        <div class="hints-keys">
+            <a class="hint" href="incidencia-form.html"><span class="key">N</span>Nueva</a>
+            <span class="hint"><span class="key">ENTER</span>Ver</span>
+            <a class="hint" href="menu.html"><span class="key">ESC</span>Volver</a>
+        </div>
+    </footer>
+</div>
+</body>
+</html>
