@@ -360,17 +360,36 @@ h1 {
 
 /* ---------- Porthole (round window) ---------- */
 .porthole {
+    position: relative;
     width: 92px;
     height: 92px;
-    display: grid;
-    place-items: center;
-    font-family: 'Orbitron', sans-serif;
-    font-weight: 900;
-    font-size: 22px;
-    color: var(--cream);
     background: var(--black);
     border: 6px solid var(--green);
     border-radius: 50%;
+}
+
+/* Foto de la cabina segun su tipo (individual, doble o suite) */
+.porthole img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* Numero de cabina sobre la foto */
+.porthole-num {
+    position: absolute;
+    left: 50%;
+    bottom: -12px;
+    padding: 2px 8px;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 900;
+    font-size: 13px;
+    color: var(--cream);
+    background: var(--black);
+    border-radius: 999px;
+    transform: translateX(-50%);
 }
 
 .porthole-green {

@@ -23,10 +23,10 @@
 
 /* ---------- Base: cielo de atardecer con lineas de escaneo ---------- */
 body {
-    min-width: 1280px;
+    min-width: 1024px;
     min-height: 100vh;
     font-family: var(--font-title);
-    font-size: 20px;
+    font-size: 14px;
     color: var(--white);
     background:
         repeating-linear-gradient(0deg, rgba(0, 0, 0, .16) 0 1px, transparent 1px 4px),
@@ -62,9 +62,9 @@ body::before {
 /* ---------- Botones: verde = confirmar, amarillo = editar/volver, rojo = peligro ---------- */
 .btn {
     display: inline-block;
-    padding: 14px 38px;
+    padding: 10px 26px;
     font-family: var(--font-title);
-    font-size: 30px;
+    font-size: 20px;
     font-weight: 800;
     font-style: normal;
     letter-spacing: 1px;
@@ -74,69 +74,69 @@ body::before {
     white-space: nowrap;
     color: var(--black);
     background: var(--green);
-    border: 3px solid var(--green);
-    box-shadow: 7px 7px 0 #0b6b30;
+    border: 2px solid var(--green);
+    box-shadow: 5px 5px 0 #0b6b30;
     transform: skewX(-12deg);
     cursor: pointer;
 }
 
 .btn:hover {
     filter: brightness(1.1);
-    transform: skewX(-12deg) translate(-2px, -2px);
+    transform: skewX(-12deg) translate(-1px, -1px);
 }
 
 .btn:focus-visible {
-    outline: 3px solid var(--white);
-    outline-offset: 4px;
+    outline: 2px solid var(--white);
+    outline-offset: 3px;
 }
 
 .btn-green {
     background: var(--green);
     border-color: var(--green);
-    box-shadow: 7px 7px 0 #0b6b30;
+    box-shadow: 5px 5px 0 #0b6b30;
 }
 
 .btn-yellow {
     color: var(--black);
     background: var(--yellow);
     border-color: var(--yellow);
-    box-shadow: 7px 7px 0 #8a6f00;
+    box-shadow: 5px 5px 0 #8a6f00;
 }
 
 .btn-red {
     color: var(--white);
     background: var(--red);
     border-color: var(--red);
-    box-shadow: 7px 7px 0 #6e0c14;
+    box-shadow: 5px 5px 0 #6e0c14;
 }
 
 .btn-small {
-    padding: 6px 20px;
-    font-size: 20px;
-    box-shadow: 4px 4px 0 #0b6b30;
+    padding: 4px 14px;
+    font-size: 14px;
+    box-shadow: 3px 3px 0 #0b6b30;
 }
 
 .btn-small.btn-red {
-    box-shadow: 4px 4px 0 #6e0c14;
+    box-shadow: 3px 3px 0 #6e0c14;
 }
 
 .btn-small.btn-yellow {
-    box-shadow: 4px 4px 0 #8a6f00;
+    box-shadow: 3px 3px 0 #8a6f00;
 }
 
 /* ---------- Logotipo ---------- */
 .logo {
     display: flex;
     align-items: center;
-    gap: 14px;
+    gap: 10px;
 }
 
 .logo-tag {
-    padding: 4px 20px;
-    font-size: 28px;
+    padding: 3px 14px;
+    font-size: 19px;
     font-weight: 800;
     font-style: italic;
-    letter-spacing: 7px;
+    letter-spacing: 5px;
     color: var(--white);
     background: var(--purple);
     transform: skewX(-12deg);
@@ -144,10 +144,10 @@ body::before {
 
 .logo-script {
     font-family: var(--font-script);
-    font-size: 56px;
+    font-size: 38px;
     line-height: 1;
     color: var(--cream);
-    text-shadow: 2px 2px 0 var(--purple), 0 0 18px rgba(162, 0, 255, .8);
+    text-shadow: 1px 1px 0 var(--purple), 0 0 12px rgba(162, 0, 255, .8);
 }
 
 /* ---------- Acceso: collage a la izquierda y formulario a la derecha ---------- */
@@ -155,25 +155,25 @@ body::before {
     position: relative;
     z-index: 1;
     min-height: 100vh;
-    padding: 50px 80px 100px;
+    padding: 34px 54px 68px;
     display: grid;
     grid-template-columns: 1.25fr 1fr;
     align-items: center;
-    gap: 40px;
+    gap: 27px;
 }
 
 .collage {
     display: grid;
     grid-template-columns: repeat(12, 1fr);
-    grid-template-rows: repeat(12, 52px);
+    grid-template-rows: repeat(12, 35px);
 }
 
 .c-hotel {
     grid-column: 1 / 9;
     grid-row: 1 / 10;
     background: #000 url("../img/hotel-escena.svg") center / cover;
-    border: 5px solid var(--cream);
-    box-shadow: 10px 10px 0 rgba(0, 0, 0, .55);
+    border: 3px solid var(--cream);
+    box-shadow: 7px 7px 0 rgba(0, 0, 0, .55);
     transform: rotate(-2deg);
 }
 
@@ -183,32 +183,32 @@ body::before {
     grid-row: 1 / 6;
     z-index: 2;
     background: #000 url("../img/piscina.svg") center / cover;
-    border: 5px solid var(--cream);
-    box-shadow: 10px 10px 0 rgba(0, 0, 0, .55);
+    border: 3px solid var(--cream);
+    box-shadow: 7px 7px 0 rgba(0, 0, 0, .55);
     transform: rotate(2deg);
 }
 
 .c-pool span {
     position: absolute;
-    left: 22px;
-    bottom: 12px;
+    left: 15px;
+    bottom: 8px;
     font-family: var(--font-script);
-    font-size: 58px;
+    font-size: 39px;
     color: var(--cream);
-    text-shadow: 2px 3px 0 #000;
+    text-shadow: 1px 2px 0 #000;
 }
 
 .c-room {
     grid-column: 5 / 12;
     grid-row: 8 / 12;
     z-index: 3;
-    padding: 0 26px 20px;
+    padding: 0 18px 14px;
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
     background: #000;
-    border: 5px solid var(--cream);
-    box-shadow: 10px 10px 0 rgba(0, 0, 0, .55);
+    border: 3px solid var(--cream);
+    box-shadow: 7px 7px 0 rgba(0, 0, 0, .55);
     transform: rotate(-4deg);
 }
 
@@ -218,8 +218,8 @@ body::before {
 }
 
 .c-room-bar {
-    height: 46px;
-    margin: 0 -26px 14px;
+    height: 31px;
+    margin: 0 -18px 10px;
     background: var(--purple);
 }
 
@@ -230,23 +230,23 @@ body::before {
 }
 
 .c-room-info b {
-    font-size: 110px;
+    font-size: 75px;
     font-weight: 900;
     line-height: .8;
 }
 
 .c-room-info span {
     text-align: right;
-    font-size: 26px;
+    font-size: 18px;
     font-weight: 700;
-    letter-spacing: 4px;
+    letter-spacing: 3px;
     text-transform: uppercase;
 }
 
 .c-room-info em {
     display: block;
     font-family: var(--font-script);
-    font-size: 42px;
+    font-size: 29px;
     font-style: normal;
     letter-spacing: 0;
     text-transform: none;
@@ -262,20 +262,20 @@ body::before {
     justify-content: center;
     color: var(--black);
     background: var(--cream);
-    border: 5px solid #000;
-    box-shadow: 0 0 0 3px var(--cream), 10px 10px 0 rgba(0, 0, 0, .55);
+    border: 3px solid #000;
+    box-shadow: 0 0 0 2px var(--cream), 7px 7px 0 rgba(0, 0, 0, .55);
     transform: rotate(-3deg);
 }
 
 .c-checkin b {
-    font-size: 68px;
+    font-size: 46px;
     font-weight: 900;
     font-style: italic;
     line-height: .9;
 }
 
 .c-checkin span {
-    font-size: 60px;
+    font-size: 41px;
     font-weight: 900;
     font-style: italic;
     line-height: .9;
@@ -285,7 +285,7 @@ body::before {
 .login-side {
     display: flex;
     flex-direction: column;
-    gap: 22px;
+    gap: 15px;
 }
 
 .brand-big {
@@ -295,80 +295,80 @@ body::before {
 }
 
 .brand-big .logo-tag {
-    font-size: 32px;
+    font-size: 22px;
 }
 
 .brand-big .logo-script {
-    margin-top: -22px;
-    font-size: 150px;
+    margin-top: -15px;
+    font-size: 102px;
 }
 
 .login-card {
-    padding: 36px 42px 40px;
+    padding: 24px 29px 27px;
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 14px;
     background: #05040e;
-    border: 2px solid #3a3a46;
-    box-shadow: 16px 16px 0 #5a00a8;
+    border: 1px solid #3a3a46;
+    box-shadow: 11px 11px 0 #5a00a8;
 }
 
 .login-card h2 {
-    font-size: 48px;
+    font-size: 33px;
     font-weight: 800;
-    letter-spacing: 3px;
+    letter-spacing: 2px;
     text-transform: uppercase;
 }
 
 .field {
     display: flex;
     flex-direction: column;
-    gap: 8px;
+    gap: 5px;
 }
 
 .field label {
-    font-size: 20px;
+    font-size: 14px;
     font-weight: 800;
-    letter-spacing: 4px;
+    letter-spacing: 3px;
     text-transform: uppercase;
     color: var(--cream);
 }
 
 .field input {
-    height: 62px;
-    padding: 0 20px;
-    font-size: 28px;
+    height: 42px;
+    padding: 0 14px;
+    font-size: 19px;
     color: var(--white);
     background: #101119;
-    border: 2px solid #4a4a56;
+    border: 1px solid #4a4a56;
 }
 
 .field input:focus {
     background: #14002a;
-    border: 3px solid var(--purple);
+    border: 2px solid var(--purple);
     outline: none;
 }
 
 .login-card .btn {
     align-self: stretch;
-    margin: 8px 12px 6px 0;
+    margin: 5px 8px 4px 0;
 }
 
 .loading {
     display: flex;
     align-items: center;
-    gap: 16px;
-    font-size: 22px;
+    gap: 11px;
+    font-size: 15px;
     font-weight: 600;
-    letter-spacing: 4px;
+    letter-spacing: 3px;
     text-transform: uppercase;
     color: var(--cream);
 }
 
 .spinner {
-    width: 38px;
-    height: 38px;
-    border: 5px solid #3a3a46;
+    width: 26px;
+    height: 26px;
+    border: 3px solid #3a3a46;
     border-top-color: var(--purple);
     border-radius: 50%;
 }

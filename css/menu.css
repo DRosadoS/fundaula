@@ -271,29 +271,6 @@ h1 {
     border-color: var(--purple);
 }
 
-/* ---------- Porthole (round window) ---------- */
-.porthole {
-    width: 92px;
-    height: 92px;
-    display: grid;
-    place-items: center;
-    font-family: 'Orbitron', sans-serif;
-    font-weight: 900;
-    font-size: 22px;
-    color: var(--cream);
-    background: var(--black);
-    border: 6px solid var(--blue);
-    border-radius: 50%;
-}
-
-.porthole-purple {
-    border-color: var(--purple);
-}
-
-.porthole-cream {
-    border-color: var(--cream);
-}
-
 /* ---------- Section tiles ---------- */
 .tiles {
     display: grid;
@@ -321,10 +298,13 @@ h1 {
     text-align: center;
 }
 
-.tile .porthole {
+/* Icono de neón de cada sección (ojo de buey con su propio aro de color) */
+.tile-icon {
     width: 120px;
     height: 120px;
-    font-size: 34px;
+    display: block;
+    background: var(--black);
+    border-radius: 50%;
 }
 
 .tile h2 {
