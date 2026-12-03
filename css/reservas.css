@@ -159,7 +159,7 @@ textarea {
     flex-wrap: wrap;
     align-items: flex-end;
     justify-content: space-between;
-    gap: 28px;
+    gap: 24px;
 }
 
 .subtitle {
@@ -173,16 +173,18 @@ textarea {
 h1 {
     font-family: 'Orbitron', sans-serif;
     font-weight: 900;
-    font-size: 46px;
+    font-size: 40px;
     line-height: 1.05;
     text-transform: uppercase;
     white-space: nowrap;
 }
 
+/* contadores + botón siempre a la derecha (como en incidencias) */
 .header-right {
+    margin-left: auto;
     display: flex;
     align-items: flex-end;
-    gap: 16px;
+    gap: 12px;
 }
 
 /* ---------- Buttons ---------- */
@@ -223,11 +225,11 @@ h1 {
 /* ---------- Counters ---------- */
 .stats {
     display: flex;
-    gap: 10px;
+    gap: 8px;
 }
 
 .stat {
-    min-width: 110px;
+    min-width: 100px;
     padding: 8px 14px;
     display: flex;
     flex-direction: column;
